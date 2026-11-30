@@ -56,7 +56,6 @@ a:focus-visible {
             padding: 12px 14px;
         }
 
-        /* homepage */
         main {
             color: #173f44;
             font-family: Arial, sans-serif;
@@ -160,31 +159,29 @@ a:focus-visible {
         .overview p {
             margin: 12px 0 0;
         }
-
-    </style>
-    <style>
-    a {
-  background: seagreen;
-  color: palegreen;
-  padding: 12px 24px;
-  border: none;
-  border-radius: 30px;
-  transition: background 0.3s ease, transform 0.3s ease;
-}
-
-/* eto ung animation kapag ginalaw ung cursor sa may button*/
-a:hover {
-  background: lightgreen;
-  transform: translateY(-3px);
-}
-
-/* etong part is kapag ndi clinick ung button, rerevert sya sa size nya*/
-a:focus-visible {
-  background: #0039cb;
-  transform: translateY(-3px);
-  outline: 2px solid #2962ff;
-  outline-offset: 2px;
-}
+        
+        a {
+            background: seagreen;
+            color: palegreen;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 30px;
+            transition: background 0.3s ease, transform 0.3s ease;
+        }
+        
+        /* eto ung animation kapag ginalaw ung cursor sa may button*/
+        a:hover {
+            background: lightgreen;
+            transform: translateY(-3px);
+        }
+        
+        /* etong part is kapag ndi clinick ung button, rerevert sya sa size nya*/
+        a:focus-visible {
+            background: #0039cb;
+            transform: translateY(-3px);
+            outline: 2px solid #2962ff;
+            outline-offset: 2px;
+        }
         .guide-intro .hero-text {max-width: 760px; margin: 0 auto;}
         .guide-grid {grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 28px;}
         .guide-grid .emoji {font-size: 30px; margin: 0 0 8px;}
@@ -203,7 +200,6 @@ a:focus-visible {
     </style>
 </head>
 <body>
-    <!-- header part -->
     <header>
         <div class="navbar" role="navigation" aria-label="Main navigation">
             <img src="imgs/Logo.png" alt="PesoNality logo" width="50" height="50">
@@ -233,7 +229,6 @@ a:focus-visible {
                 <div class="overview-grid guide-grid">
                     <article>
                         <p class="emoji"><img src="imgs/pig.png" alt="Pig Emoji" width="64" height="64"></p>
-
                         <!-- Spending Archetypes -->
                         <h3>Saver</h3>
                         <p>Keeps money aside first and spends what is left. Feels uneasy when the savings number goes down.</p>
@@ -309,8 +304,6 @@ a:focus-visible {
                     </article>
                 </div>
                 <section class="summary">
-
-                    <!-- Summary -->
                     <h2>Summary</h2>
                     <div class="table-wrap">
                         <table>
