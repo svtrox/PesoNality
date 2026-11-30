@@ -6,34 +6,56 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
      <title>About & Contact | PesoNality</title>
      <style>
+        
+     a {
+  background: seagreen;
+  color: palegreen;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 30px;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
 
+/* eto ung animation kapag ginalaw ung cursor sa may button*/
+a:hover {
+  background: lightgreen;
+  transform: translateY(-3px);
+}
+
+/* etong part is kapag ndi clinick ung button, rerevert sya sa size nya*/
+a:focus-visible {
+  background: #0039cb;
+  transform: translateY(-3px);
+  outline: 2px solid #2962ff;
+  outline-offset: 2px;
+}
+
+        body {
+            margin: 0;
+        }
         .navbar {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        padding: 12px 6%;
-        background-color: white;
-        font-family: Arial, sans-serif;
-        }
-
-        .navbar img {
-        width: 50px;
-        height: 50px;
-        }
-
-        .navbar ul {
-        display: flex;
-        gap: 12px;
-        margin: 0;
-        padding: 0;
-        list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 6%;
+            background-color: #ffffff;
+            font-family: Arial;
         }
 
         .navbar a {
-        color: #252525;
-        text-decoration: none;
-        padding: 12px 14px;
-        font-size: 15px;
+            color: #252525;
+            text-decoration: none;
+        }
+
+        .navbar ul {
+            display: flex;
+            gap: 12px;
+            justify-content: center;
+            list-style: none;
+        }
+
+        .navbar li a {
+            padding: 12px 14px;
         }
 
         .container {
@@ -141,22 +163,15 @@
 
 <body>
     <header>
-
-    <nav class="navbar">
-
-           <img src="imgs/Logo.png" alt="Da logo" width="50" height="50">
-
+        <div class="navbar" role="navigation" aria-label="Main navigation">
+            <img src="imgs/Logo.png" alt="PesoNality logo" width="50" height="50">
             <ul>
-
                 <li><a href="index.html">Home</a></li>
                 <li><a href="budgetguides.html">Budget Guides</a></li>
-                <li><a href="about.html">About & Contact</a></li>
+                <li><a href="about.html" aria-current="page">About &amp; Contact</a></li>
             </ul>
-
-        </nav>
-
- </header>
-
+        </div>
+    </header>
     <main>
         <h1>Meet the Team</h1>
         <p style="font-size: 24px; text-align: center; margin-bottom: auto; font-family: Georgia, 'Times New Roman', Times, serif;">On PesoNality, we think budgeting advice sounds better when it fits how you actually spend.</p>
@@ -169,17 +184,17 @@
         <section class="team">
             <div class="member">
 
-                <img src="" alt="Member Name 1">
+                <img src="imgs/AJ.jpg" alt="AJ">
                 <div>
                     <h3>Jon Aldrich Laredo</h3>
-                    <p class="role">Content Writer & Planner</p>
-                    <p class="personality">"Mahilig kumain"</p>
+                    <p class="role">Designer & Saver</p>
+                    <p class="personality">"Mahilig mag-ipon"</p>
                 </div>
 
             </div>
 
             <div class="member">
-                <img src="" alt="Member Name 2">
+                <img src="imgs/portia.jpg" alt="Portia">
                 <div>
                     <h3>Portia Alaina Sebastian</h3>
                     <p class="role">Developer & Spender</p>
@@ -188,17 +203,17 @@
             </div>
 
             <div class="member">
-                <img src="imgs/gertrude.jpg" alt="Member Name 3">
+                <img src="imgs/gertrude.jpg" alt="Gertrude">
                 <div>
                     <h3>Gertrude Sofia Edelweiss Principe</h3>
-                    <p class="role">Designer & Saver</p>
-                    <p class="personality">"Mahilig mag-ipon"</p>
+                    <p class="role">Content Writer & Planner</p>
+                    <p class="personality">"Mahilig kumain"</p>
 
                 </div>
             </div>
 
             <div class="member">
-                <img src="" alt="Member Name 4">
+                <img src="imgs/MarkYuri.png" alt="Yuri">
                 <div>
                     <h3>Mark Yuri Geraldizo</h3>
                     <p class="role">Researcher & Impulse Buyer</p>

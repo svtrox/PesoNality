@@ -5,7 +5,29 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Budget Guides | PesoNality</title>
     <style>
-        /* Navigation bar */
+        a {
+  background: seagreen;
+  color: palegreen;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 30px;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+/* eto ung animation kapag ginalaw ung cursor sa may button*/
+a:hover {
+  background: lightgreen;
+  transform: translateY(-3px);
+}
+
+/* etong part is kapag ndi clinick ung button, rerevert sya sa size nya*/
+a:focus-visible {
+  background: #0039cb;
+  transform: translateY(-3px);
+  outline: 2px solid #2962ff;
+  outline-offset: 2px;
+}
+        /* nav bar */
         body {
             margin: 0;
         }
@@ -25,6 +47,7 @@
 
         .navbar ul {
             display: flex;
+            gap: 12px;
             justify-content: center;
             list-style: none;
         }
@@ -33,7 +56,7 @@
             padding: 12px 14px;
         }
 
-        /* Homepage content */
+        /* homepage */
         main {
             color: #173f44;
             font-family: Arial, sans-serif;
@@ -52,7 +75,7 @@
             line-height: 1.65;
         }
 
-        /* Pink introduction section */
+        /* pink intro section */
         .hero {
             padding: 48px 7% 0;
             background-color: #f6dce6;
@@ -89,7 +112,7 @@
             margin: 20px 0 24px;
         }
 
-        /* Overview section */
+        /* overview section */
         .overview {
             padding: 72px 7% 84px;
             background-color: #ffffff;
@@ -144,6 +167,28 @@
     </style>
 
     <style>
+         a {
+  background: seagreen;
+  color: palegreen;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 30px;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+/* eto ung animation kapag ginalaw ung cursor sa may button*/
+a:hover {
+  background: lightgreen;
+  transform: translateY(-3px);
+}
+
+/* etong part is kapag ndi clinick ung button, rerevert sya sa size nya*/
+a:focus-visible {
+  background: #0039cb;
+  transform: translateY(-3px);
+  outline: 2px solid #2962ff;
+  outline-offset: 2px;
+}
         .navbar ul {margin-left: auto;}
         .guide-intro {display: block;}
         .guide-intro .hero-text {max-width: 760px; margin: 0 auto;}
@@ -165,20 +210,19 @@
     </style>
 </head>
 <body>
-    <!-- Header part -->
+    <!-- header part -->
     <header>
-        <nav class="navbar" aria-label="Main navigation">
-            <img src="imgs/Logo.png" alt="Da logo" width="50" height="50">
+        <div class="navbar" role="navigation" aria-label="Main navigation">
+            <img src="imgs/Logo.png" alt="PesoNality logo" width="50" height="50">
             <ul>
                 <li><a href="index.html">Home</a></li>
                 <li><a href="budgetguides.html" aria-current="page">Budget Guides</a></li>
-                <li><a href="about.html">About & Contact</a></li>
+                <li><a href="about.html">About &amp; Contact</a></li>
             </ul>
-        </nav>
+        </div>
     </header>
-
     <main>
-        <!-- Headline -->
+        <!-- headline -->
         <section class="hero">
             <div class="hero-inner guide-intro">
                 <div class="hero-text">
@@ -312,11 +356,8 @@
             </div>
         </section>
     </main>
-    <footer>
-    <nav class="navbar site-footer" aria-label="Footer">
-        <small>&copy; CS 1105 - PesoNality</small>
-        </ul>
-    </nav>
-</footer>
+    <div class="navbar site-footer">
+    <small>&copy; CS 1105 - PesoNality</small>
+</div>
 </body>
 </html>
